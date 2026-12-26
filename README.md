@@ -39,7 +39,7 @@ The newsletter checkbox remains hidden while `newsletterEnabled` is false. Enabl
 ## GitHub Pages deployment
 
 1. The repository is `davidshapiro13/kjshapiro-books`, with the preview at `https://davidshapiro13.github.io/kjshapiro-books/`. Commit and push site changes to `main`. `Archive/` is ignored to avoid publishing the reference collection.
-2. In repository Settings → Pages, publish from the `main` branch, root folder.
+2. GitHub Pages is enabled from the `main` branch, root folder. Future pushes to `main` publish automatically.
 3. Review the GitHub Pages preview and resolve the remaining asset checklist.
 4. When ready to switch the domain, change the base URL in `404.html` from `/kjshapiro-books/` to `/`. Verify domain ownership with GitHub, add `www.kjshapiro.com` as the custom domain, and configure the GoDaddy DNS records according to GitHub's current instructions. Preserve email records. No `CNAME` file is included yet because the domain has not been connected.
 5. Enable HTTPS after the certificate is available. Test both the bare and `www` addresses, navigation, downloads, videos, and contact delivery before canceling old hosting.

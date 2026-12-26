@@ -80,7 +80,7 @@ Record URLs and answers in `assets/media-links.md`. To activate media, also copy
 
 ## Implementation status
 
-- Six pages and a home-page entry point are built; hosting and DNS are unchanged.
+- Six pages are published to GitHub Pages at https://davidshapiro13.github.io/kjshapiro-books/. GoDaddy hosting and domain DNS remain unchanged.
 - Contact posts to the existing Formspree endpoint, including when JavaScript is unavailable. Live delivery confirmation and newsletter integration remain pending.
 - Facebook is configured as a follow link on Home; the original live widget is not reproduced.
 - Classroom navigation is active across all pages; its four PDF downloads are included.
